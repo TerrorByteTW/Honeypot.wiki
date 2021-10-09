@@ -39,8 +39,14 @@ honeypot.reload
 blocks-broken-before-action-taken: 1
 * The amount of Honeypot blocks a player is required to break before action is taken. Default is 1
 
-allow-destruction: true
+allow-player-destruction: true
 * Enables or disables the destruction of Honeypot blocks. If this is true, blocks-broken-before-action-taken will be ignored and default to 1. Default is true.
+
+allow-explode: false
+* Enables Honeypot blocks to be blown up (Creepers, Ghasts, TNT, etc.)
+
+allow-enderman: false
+* Enables enderman to pick up and remove Honeypot blocks
 
 kick-reason: "Kicked for breaking honeypot blocks. Don't grief!"
 * This message will be displayed for *kick* type Honeypots.
