@@ -49,7 +49,7 @@ allow-enderman: false
 * Enables enderman to pick up and remove Honeypot blocks
 
 enable-container-actions: true
-* Enables honeypot actions on containers if they are opened, not just if they are broken (Applies to version 1.2+) 
+* Enables honeypot actions on containers if they are opened, not just if they are broken. Does not apply to Enderchests since their inventories are unique to each player (Applies to version 1.2+) 
 
 kick-reason: "Kicked for breaking honeypot blocks. Don't grief!"
 * This message will be displayed for *kick* type Honeypots.
