@@ -48,6 +48,9 @@ allow-explode: false
 allow-enderman: false
 * Enables enderman to pick up and remove Honeypot blocks
 
+enable-container-actions: true
+* Enables honeypot actions on containers if they are opened, not just if they are broken (Applies to version 1.2+) 
+
 kick-reason: "Kicked for breaking honeypot blocks. Don't grief!"
 * This message will be displayed for *kick* type Honeypots.
 
@@ -56,3 +59,6 @@ ban-reason: "You have been banned for breaking honeypot blocks"
 
 warn-message: "Please don't grief builds!"
 * This message will be send to the player if they attempt to break a *warn* type Honeypot.
+
+chat-prefix: "&b[Honeypot]"
+* The prefix the plugin will use when spitting out chat messages (Applies to version 1.2+)
