@@ -39,6 +39,8 @@ honeypot.update (Applies to version 1.3+)
 * Notifies anyone with this permission if there are updates to the plugin at player join
 
 ## Config.yml
+See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config) for an example config.yml
+
 blocks-broken-before-action-taken: 1
 * The amount of Honeypot blocks a player is required to break before action is taken. Default is 1
 
