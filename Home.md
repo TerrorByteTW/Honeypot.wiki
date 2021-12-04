@@ -35,6 +35,9 @@ honeypot.exempt
 honeypot.reload
 * Allows players to reload the configuration file
 
+honeypot.update (Applies to version 1.3+)
+* Notifies anyone with this permission if there are updates to the plugin at player join
+
 ## Config.yml
 blocks-broken-before-action-taken: 1
 * The amount of Honeypot blocks a player is required to break before action is taken. Default is 1
@@ -60,5 +63,5 @@ ban-reason: "You have been banned for breaking honeypot blocks"
 warn-message: "Please don't grief builds!"
 * This message will be send to the player if they attempt to break a *warn* type Honeypot.
 
-chat-prefix: "&b[Honeypot]"
+chat-prefix: "&b[Honeypot]&r"
 * The prefix the plugin will use when spitting out chat messages (Applies to version 1.2+)
