@@ -1,4 +1,4 @@
-# For a detailed explanation of what these config items do, please visit the GitHub Wiki page here: https://github.com/redstonefreak589/Honeypot/wiki#configyml
+`# For a detailed explanation of what these config items do, please visit the GitHub Wiki page here: https://github.com/redstonefreak589/Honeypot/wiki#configyml
 
 blocks-broken-before-action-taken: 1
 
@@ -16,4 +16,4 @@ ban-reason: You have been banned for breaking honeypot blocks
 
 warn-message: Please don't grief builds!
 
-chat-prefix: '&b[Honeypot]&r'
+chat-prefix: '&b[Honeypot]&r'`
