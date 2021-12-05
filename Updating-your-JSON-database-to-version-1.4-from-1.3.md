@@ -1,4 +1,4 @@
-Hi everyone! With version 1.4 comes a new JSON format, and it's crucial you update your HoneypotBlocks file manually in order to support this. I unfortunately cannot do this within the plugin due to me not being able to guess where you blocks are. Luckily, it's very simple :)
+Hi everyone! With version 1.4 comes a new JSON format for HoneypotBlocks, and it's crucial you update that file manually in order to support this. I unfortunately cannot do this within the plugin due to me not being able to guess where you blocks are. Luckily, it's very simple :)
 
 Here is an example JSON entry from Honeypot version 1.3:
 
