@@ -8,4 +8,4 @@ And here is an example from Honeypot version 1.4:
 
 `[{"coordinates":"-208, 64, -594","action":"notify","worldName":"world"}]`
 
-Can you spot the difference? If you said "worldName", you'd be correct! You simply need to manually add your world name to each value. You can do this with any online JSON editor. I recommend [this site](https://jsoneditoronline.org/) to do this. Just add the "worldName" value in quotes and enter the world name your Honeypot resides in. This is case sensitive! Once you do that, save the file and run /honeypot reload in game or in console. Your honeypot blocks will be functioning again!
+Can you spot the difference? If you said "worldName", you'd be correct! You simply need to manually add your world name to each value. You can do this with any text editor. I recommend [this site](https://jsoneditoronline.org/) for ease of use, however. Just add the "worldName" value in quotes and enter the world name your Honeypot resides in. This is case sensitive! Once you do that, save the file and run /honeypot reload in game or in console. Your honeypot blocks will be functioning again!
