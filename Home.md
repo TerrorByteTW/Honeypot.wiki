@@ -42,7 +42,7 @@ honeypot.update (Applies to version 1.3+)
 See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config) for an example config.yml
 
 database: sqlite
-* This value determines whether the plugin uses JSON or SQLite for storage. Defaults to SQLite which is lightyears better, but you still have the option. Valid options are sqlite or json. Defaults to json if this value is incorrect or doesn't exist.
+* This value determines whether the plugin uses JSON or SQLite for storage. Defaults to SQLite which is lightyears better, but you still have the option. Valid options are sqlite or json. Defaults to sqlite if this value is incorrect or doesn't exist.
 
 blocks-broken-before-action-taken: 1
 * The amount of Honeypot blocks a player is required to break before action is taken. Default is 1
