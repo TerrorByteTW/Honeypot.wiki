@@ -1,21 +1,66 @@
-\# For a detailed explanation of what these config items do, please visit the GitHub Wiki page here: https://github.com/redstonefreak589/Honeypot/wiki#configyml
+```
+######################################################################
+#                 D A T A B A S E   S E T T I N G S                  #
+######################################################################
 
+# File verison (do NOT edit):
+file-version: 2
+
+# Default database. Options are sqlite or json, sqlite is default (JSON is NOT recommended, but available)
 database: sqlite
 
+######################################################################
+#                     A C T I O N   S E T T I N G S                  #
+######################################################################
+
+# The number of honeypot blocks a player is allowed to break before any action is taken. Default is 1 (immediate action)
 blocks-broken-before-action-taken: 1
 
-allow-player-destruction: false
+# Allow players to break Honeypot blocks. If set to false, the block will not be allowed to be broken
+# If set to true, then blocks-broken-before-player-action-taken will be IGNORED
+allow-player-destruction: true
 
+# Allow honeypot blocks to be blown up (TnT, Creepers, Ghasts, etc.). Default is false
 allow-explode: false
 
+# Allow enderman to pick up Honeypot blocks. Default is false
 allow-enderman: false
 
+# Enable actions when a player opens any container (excluding entity containers like Donkeys and Villagers)
 enable-container-actions: true
 
-kick-reason: Kicked for breaking honeypot blocks. Don't grief!
+# Allow custom actions. Defaults to false because this could allow for potentially malicious command execution
+enable-custom-actions: false
 
-ban-reason: You have been banned for breaking honeypot blocks
+######################################################################
+#                      C H A T   S E T T I N G S                     #
+######################################################################
 
-warn-message: Please don't grief builds!
+# Set the reason given when a honeypot kicks, bans, or warns a player
+kick-reason: "Kicked for breaking honeypot blocks. Don't grief!"
+ban-reason: "You have been banned for breaking honeypot blocks"
+warn-message: "Please don't grief builds!"
 
-chat-prefix: '&b[Honeypot]&r'
+# The chat prefix for the plugin. Allows you to format it to match your server! :)
+chat-prefix: "&b[Honeypot]&r"
+
+######################################################################
+#                     F I L T E R   S E T T I N G S                  #
+######################################################################
+
+# Enabling these filters will prevent staff from creating honeypot blocks that AREN'T in the respective list below.
+filters:
+  blocks: false
+  inventories: false
+
+# These filter inventory openings and creation of honeypot blocks on inventories. If the filter is enabled and a player tries to open an Honeypot block that has an inventory
+# not listed here, they will be allowed to open it without actions being taken. If they try to break the Honeypot, action WILL be taken (Unless block filters are enabled)
+allowed-inventories:
+  - CHEST
+  - FURNACE
+
+# This filter only prevents creation of these types of honeypots. If a honeypot has been previously created but is not a part of the filter, actions will still apply
+# This is to prevent honeypots from being created but not removed upon breaking
+allowed-blocks:
+  - DIAMOND_ORE
+```
