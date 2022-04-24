@@ -46,7 +46,7 @@ See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config
 
 ## Creating custom actions
 1. Run /honeypot create custom (Be sure custom actions are enabled in the config and you have the honeypot.custom permission)
-2. Type your action in chat without the / (For example, `/say Hi!` would be `say Hi!`). Type `cancel` to cancel creation.
+2. Type your action command in chat without the / (For example, `/say Hi!` would be `say Hi!`). Type `cancel` to cancel creation.
 3. Test your block!
 
 If you do not type an action within 10 seconds, creation is cancelled.
