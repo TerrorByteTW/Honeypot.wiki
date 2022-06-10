@@ -2,7 +2,7 @@
 
 ## Commands
 /honeypot
-* The main command for the Honeypot plugin
+* The main command for the Honeypot plugin. This will bring up the GUI by default
 
 /honeypot create <ban | kick | warn | notify | nothing | custom>
 * Create a Honeypot block with the following action. 
@@ -12,6 +12,12 @@
 
 /honeypot reload
 * Reload the configuration file
+
+/honeypot locate
+* Locates all Honeypots within a defined radius (Configuration in config.yml)
+
+/honeypot help
+* Shows the Honeypot help message
 
 ## Permissions
 honeypot.*
@@ -27,13 +33,16 @@ honeypot.custom
 * Allows players to use the **/honeypot create custom** subcommand.
 
 honeypot.remove
-* Allows players to use the **/honeypot remove** command. Also enables players to break Honeypot blocks regardless of if the config disables Honeypot destruction or not.
+* Enables players to break Honeypot blocks regardless of if the config disables Honeypot destruction or not.
+
+honeypot.removecommand
+* Allows players to use the **/honeypot remove** command.
 
 honeypot.notify
 * Players with this permission are notified to the destruction of *notify* Honeypots, meaning any Honeypot created with **/honeypot create notify** will notify players with this permission.
 
 honeypot.exempt
-* Players with this permission are exempt from all Honeypot actions. Please note if the plugin config disables Honeypot breaking, the player is exempt from an action, and does not have the honeypot.remove permission, the honeypot block block will not be removed however no action will be taken.
+* Players with this permission are exempt from all Honeypot actions. Please note if the plugin config disables Honeypot breaking, the player is exempt from an action, and does not have the `honeypot.remove` permission, the honeypot block will not be removed however no action will be taken.
 
 honeypot.reload
 * Allows players to reload the configuration file
