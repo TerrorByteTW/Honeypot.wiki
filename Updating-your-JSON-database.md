@@ -1,4 +1,4 @@
-# JSON support has been removed as of 1.6.5, and will likely not be re-added. If you are still using legacy versions of the plugin, the below information is still useful.
+# JSON support has been removed as of v1.6.5, and will likely not be re-added. If you are still using legacy versions of the plugin, the below information is still useful.
 
 Hi everyone! With version 1.4 comes a new JSON format for HoneypotBlocks, and it's crucial you update that file manually in order to support this. I unfortunately cannot do this within the plugin due to me not being able to guess where you blocks are. Luckily, it's very simple :)
 
