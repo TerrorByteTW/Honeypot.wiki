@@ -47,7 +47,7 @@ honeypot.exempt
 honeypot.reload
 * Allows players to reload the configuration file
 
-honeypot.update (Applies to version 1.3+)
+honeypot.update
 * Notifies anyone with this permission if there are updates to the plugin at player join
 
 ## Config.yml
