@@ -1,3 +1,5 @@
+Config.yml:
+
 ```
 ######################################################################
 #                 D A T A B A S E   S E T T I N G S                  #
@@ -67,4 +69,55 @@ allowed-inventories:
 # This is to prevent honeypots from being created but not removed upon breaking
 allowed-blocks:
   - DIAMOND_ORE
+```
+
+Gui.yml
+```
+######################################################################
+#                   C O N F I G   S E T T I N G S                    #
+######################################################################
+
+# File verison (do NOT edit):
+file-version: 4
+
+######################################################################
+#                       G U I   S E T T I N G S                      #
+######################################################################
+
+# If multiple pages are present, which item should represent the "next page" button?
+next-page-item: ARROW
+
+# If multiple pages are present, which item should represent the "current page" button?
+current-page-item: NAME_TAG
+
+# If multiple pages are present, which item should represent the "previous page" button?
+previous-page-item: ARROW
+
+# Should honeypots reflect their actual material in the GUI, or should they be a static icon?
+display-button-as-honeypot: true
+
+# If the above is false, which item should be used to represent honeypots in the GUI?
+default-gui-button: DIAMOND_ORE
+
+# The buttons to display in the main menu
+main-buttons:
+  create-button: GREEN_CONCRETE
+  remove-button: DIAMOND_PICKAXE
+  list-button: BOOK
+  locate-button: SPYGLASS
+
+# The buttons to display in the remove inventory
+remove-buttons:
+  remove-all-button: RED_CONCRETE
+  remove-near-button: YELLOW_CONCRETE
+  remove-target-button: GREEN_CONCRETE
+
+# The buttons to display in the create menu
+create-buttons:
+  kick-button: YELLOW_CONCRETE
+  ban-button: RED_CONCRETE
+  warn-button: GREEN_CONCRETE
+  notify-button: OAK_SIGN
+  nothing-button: BARRIER
+  custom-button: WRITTEN_BOOK
 ```
