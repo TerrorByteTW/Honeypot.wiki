@@ -4,13 +4,14 @@
 ######################################################################
 
 # File verison (do NOT edit):
-file-version: 2
+file-version: 3
 
-# Default database. Options are sqlite or json, sqlite is default (JSON is NOT recommended, but available)
-database: sqlite
+# The database-type option has been removed for now. The only options were JSON and SQLite.
+# JSON support has been removed because I did not like how it was implemented, and it was very difficult to build on to. The default and only option is SQLite, however I plan
+# on implementing some more options in the future
 
 ######################################################################
-#                     A C T I O N   S E T T I N G S                  #
+#                     P L U G I N   S E T T I N G S                  #
 ######################################################################
 
 # The number of honeypot blocks a player is allowed to break before any action is taken. Default is 1 (immediate action)
@@ -31,6 +32,9 @@ enable-container-actions: true
 
 # Allow custom actions. Defaults to false because this could allow for potentially malicious command execution
 enable-custom-actions: false
+
+# Range in which /honeypot locate and /honeypot remove near (And their GUIs) will search
+search-range: 5
 
 ######################################################################
 #                      C H A T   S E T T I N G S                     #
