@@ -42,7 +42,10 @@ honeypot.update (Applies to version 1.3+)
 * Notifies anyone with this permission if there are updates to the plugin at player join
 
 ## Config.yml
-See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config) for an example config.yml and an explanation of all values.
+See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config#configyml) for an example config.yml and an explanation of all values.
+
+## Gui.yml
+See [this link](https://github.com/TerrrorByte/Honeypot/wiki/Example-Config#guiyml) for an example gui.yml and an explanation of all values.
 
 ## Creating custom actions
 1. Run /honeypot create custom (Be sure custom actions are enabled in the config and you have the honeypot.custom permission)
