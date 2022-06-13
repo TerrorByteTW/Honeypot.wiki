@@ -32,7 +32,7 @@ import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.plugin.java.JavaPlugin;
 
-import me.terrorbyte.honeypot.api.events.HoneypotPrePlayerBreakEvent;
+import org.reprogle.honeypot.api.events.HoneypotPrePlayerBreakEvent;
 
 public class Test extends JavaPlugin implements Listener {
     
