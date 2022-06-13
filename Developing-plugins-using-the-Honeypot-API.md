@@ -1,6 +1,4 @@
 To develop with the Honeypot API, you first need to add the Honeypot plugin as a dependency. To do this:
-* You must have a basic knowledge of Maven
-* You must have a Maven project
 
 First, add the following Maven repository, if not already added:
 ```xml
