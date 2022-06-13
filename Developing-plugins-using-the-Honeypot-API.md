@@ -1,6 +1,10 @@
-To develop with the Honeypot API, you first need to add the Honeypot plugin as a dependency. To do this:
+To develop with the Honeypot API, you first need to add the Honeypot plugin as a dependency. There are two methods to do this: Jitpack and GitHub Packages. Jitpack compiles on the fly, while GitHub Packages are precompiled. GitHub Packages are also uploaded on each commit and may contain bugs but also contain the latest features, while Jitpack only compiles releases (This, however, is configurable by changing your pom.xml to point to the latest commit ID, but it requires more work).
 
-First, add the following Maven repository, if not already added:
+# Setting up your project
+
+## Using Maven and Jitpack
+
+Add the repo and the dependency to your `pom.xml`
 ```xml
 <repositories>
   <repository>
@@ -10,20 +14,68 @@ First, add the following Maven repository, if not already added:
 </repositories>
 ```
 
-Next, add the Honeypot API as a dependency for your plugin
 ```xml
 <dependencies>
   <dependency>
     <groupId>org.reprogle</groupId>
     <artifactId>honeypot-api</artifactId>
-    <version>2.0.2.1</version>
+    <version>API_VERSION</version>
   </dependency>
 </dependencies>
 ```
 
+Replace the `API_VERSION` with the version of the API you want. You can also enter something like `[2.0.2.1,)` to use, at minimum, version 2.0.2.1 but try to use the latest available.
+
+## Using Maven with GitHub Packages
+
+Add the repo and the dependency to your `pom.xml`
+
+```xml
+<repositories>
+  <repository>
+      <id>github</id>
+      <name>GitHub TerrrorByte Apache Maven Packages</name>
+      <url>https://maven.pkg.github.com/TerrrorByte/Honeypot</url>
+      <releases><enabled>true</enabled></releases>
+      <snapshots><enabled>true</enabled></snapshots>
+  </repository>
+</repositories>
+```
+
+```xml
+<dependencies>
+  <dependency>
+    <groupId>org.reprogle</groupId>
+    <artifactId>honeypot-api</artifactId>
+    <version>API_VERSION</version>
+  </dependency>
+</dependencies
+```
+
+Replace the `API_VERSION` with the version of the API you want. You can also enter something like `[2.0.2.1,)` to use, at minimum, version 2.0.2.1 but try to use the latest available.
+
+Add the authentication to the Package Registry in your global `settings.xml`:
+`USER_HOME\.m2\settings.xml`
+```xml
+<servers>
+  <server>
+      <id>github</id>
+      <username>YOUR_USERNAME</username>
+      <password>YOUR_AUTH_TOKEN</password>
+  </server>
+</servers>
+```
+
+For more info on creating an auth token, see this article: [Creating a personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token)
+
+Replace the `YOUR_AUTH_TOKEN` with a generated GitHub personal access token:
+_GitHub > Settings > Developer Settings > Personal access tokens > Generate new token_.
+The token needs at least the read:packages scope.
+
 Shading is not necessary as the Honeypot Core is required for use with this API. You will need to either [depend or softdepend](https://www.spigotmc.org/wiki/plugin-yml/#optional-attributes) Honeypot in your plugin.yml.
 
-For now, the API only includes 7 events. However, it's as easy to use as this!
+# Demo Plugin
+For now, the API only includes 7 events. However, it's as easy to use as this! This code is all you need to build a 100% functional plugin using the Honeypot API
 
 ```java
 package me.terrorbyte.test;
@@ -56,3 +108,6 @@ public class Test extends JavaPlugin implements Listener {
     }
 }
 ```
+
+# JavaDoc
+JavaDocs are available over at Jitpack: [View Honeypot JavaDoc](https://jitpack.io/org/reprogle/TerrrorByte/Honeypot/honeypot-api/latest/javadoc/)
