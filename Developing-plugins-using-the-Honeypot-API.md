@@ -109,5 +109,5 @@ public class Test extends JavaPlugin implements Listener {
 }
 ```
 
-# JavaDoc
-JavaDocs are available over at Jitpack: [View Honeypot JavaDoc](https://jitpack.io/com/github/TerrrorByte/Honeypot/honeypot-api/latest/javadoc/)
+# JavaDocs
+JavaDocs are available over at Jitpack: [View Honeypot JavaDocs](https://jitpack.io/com/github/TerrrorByte/Honeypot/honeypot-api/latest/javadoc/)
