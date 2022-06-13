@@ -6,8 +6,8 @@ First, add the following Maven repository, if not already added:
 ```xml
 <repositories>
   <repository>
-    <id>sonatype</id>
-    <url>https://s01.oss.sonatype.org/content/groups/public/</url>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
   </repository>
 </repositories>
 ```
@@ -18,7 +18,7 @@ Next, add the Honeypot API as a dependency for your plugin
   <dependency>
     <groupId>org.reprogle</groupId>
     <artifactId>honeypot-api</artifactId>
-    <version>2.0.2</version>
+    <version>2.0.2.1</version>
   </dependency>
 </dependencies>
 ```
