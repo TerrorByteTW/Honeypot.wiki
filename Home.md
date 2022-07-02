@@ -19,6 +19,9 @@
 /honeypot help
 * Shows the Honeypot help message
 
+/honeypot upgrade
+* Upgrades custom honeypots from version 1.6 to < 2.1.0 to the 2.1.0 format.
+
 ## Permissions
 honeypot.*
 * Wildcard permission. Grants all permissions to players who have this, including Honeypot exemptions
@@ -49,6 +52,9 @@ honeypot.reload
 
 honeypot.update
 * Notifies anyone with this permission if there are updates to the plugin at player join
+
+honeypot.upgrade
+* Allows use of the /honeypot upgrade command. This command can be extremely destructive, so please be careful!
 
 ## Config.yml
 See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config#configyml) for an example config.yml and an explanation of all values.
