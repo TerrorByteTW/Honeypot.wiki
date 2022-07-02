@@ -27,6 +27,14 @@ There are three placeholders for custom actions. These can be used in commands, 
 - %pLocation% - The location of the Player
 - %bLocation% - The location of the Honeypot
 
+## Icons
+If you use the Honeypot GUI to create a custom action, you will see 3 different icons:
+1. Command Block
+2. Tripwire Hook
+3. Book
+
+These correspond to command, permission, and broadcast types, respectively, making it just a bit easier to identify your custom action.
+
 ## Example
 Take a look at the below action. This is one of the included demo actions in the plugin.
 
