@@ -9,9 +9,9 @@ I do not suggest renaming the imported actions unless you absolutely need to. Im
 
 ## Custom Action Types
 There are three types of custom actions, and more may be implemented soon:
-1. command
-2. permission
-3. broadcast
+1. Command
+2. Permission
+3. Broadcast
 
 A command action runs a list of commands. No longer are you limited to just one command!
 A permission action can grant and remove permissions from a player upon breaking.
@@ -28,12 +28,12 @@ There are three placeholders for custom actions. These can be used in commands, 
 - %bLocation% - The location of the Honeypot
 
 ## Icons
-If you use the Honeypot GUI to create a custom action, you will see 3 different icons:
+If you use the Honeypot GUI to create a custom action, you will see 1 of 3 different icons for each custom action you have configured:
 1. Command Block
 2. Tripwire Hook
 3. Book
 
-These correspond to command, permission, and broadcast types, respectively, making it just a bit easier to identify your custom action.
+These correspond to command, permission, and broadcast types, respectively. The name of these items will be the name of your action. This makes it just a bit easier to identify your custom action.
 
 ## Example
 Take a look at the below action. This is one of the included demo actions in the plugin.
