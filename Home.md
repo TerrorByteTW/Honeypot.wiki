@@ -60,6 +60,6 @@ See [this link](https://github.com/TerrrorByte/Honeypot/wiki/Example-Config#guiy
 See [this link](https://github.com/TerrrorByte/Honeypot/wiki/Example-Config#honeypotsyml) for an example honeypots.yml and an explanation of all values.
 
 ## Creating custom actions
-1. Create your Custom Action in the honeypots.yml file (See [this page]() for more info)
+1. Create your Custom Action in the honeypots.yml file (See [this page](https://github.com/TerrrorByte/Honeypot/wiki/Creating-Custom-Actions) for more info)
 2. Type `/honeypot create custom <action name>`. Action Name will tab-complete based on values in the config!
-2a. You may also use the GUI to create custom actions. See [this page]() for info one what each icon means in the GUI.
+2a. You may also use the GUI to create custom actions. See [this page](https://github.com/TerrrorByte/Honeypot/wiki/Creating-Custom-Actions) for info one what each icon means in the GUI.
