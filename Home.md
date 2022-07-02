@@ -56,6 +56,9 @@ See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config
 ## Gui.yml
 See [this link](https://github.com/TerrrorByte/Honeypot/wiki/Example-Config#guiyml) for an example gui.yml and an explanation of all values.
 
+## Honeypots.yml
+See [this link](https://github.com/TerrrorByte/Honeypot/wiki/Example-Config#honeypotsyml) for an example honeypots.yml and an explanation of all values.
+
 ## Creating custom actions
 1. Run /honeypot create custom _or_ use the GUI (Be sure custom actions are enabled in the config and you have the honeypot.custom permission)
 2. Type your action command in chat without the / (For example, `/say Hi!` would be `say Hi!`). Type `cancel` to cancel creation.
