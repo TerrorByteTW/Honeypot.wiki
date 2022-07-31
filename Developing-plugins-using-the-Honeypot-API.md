@@ -18,7 +18,7 @@ Add the repo and the dependency to your `pom.xml`
 <dependencies>
   <dependency>
     <groupId>org.reprogle</groupId>
-    <artifactId>Honeypot</artifactId>
+    <artifactId>honeypot-api</artifactId>
     <version>API_VERSION</version>
   </dependency>
 </dependencies>
