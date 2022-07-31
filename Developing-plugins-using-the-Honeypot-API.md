@@ -18,13 +18,13 @@ Add the repo and the dependency to your `pom.xml`
 <dependencies>
   <dependency>
     <groupId>org.reprogle</groupId>
-    <artifactId>honeypot-api</artifactId>
+    <artifactId>Honeypot</artifactId>
     <version>API_VERSION</version>
   </dependency>
 </dependencies>
 ```
 
-Replace the `API_VERSION` with the version of the API you want. You can also enter something like `[2.0.2.1,)` to use, at minimum, version 2.0.2.1 but try to use the latest available.
+Replace the `API_VERSION` with the version of the API you want. You can also enter something like `[2.0.2.1,)` to use, at minimum, version 2.0.2.1 but try to use the latest available. If the version hasn't been built by Jitpack yet, then it may look like Maven will "freeze" on downloading. Don't worry! It's just building the API, and this may take a while (3-5 minutes).
 
 ## Using Maven with GitHub Packages
 
