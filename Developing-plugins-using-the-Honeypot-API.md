@@ -1,4 +1,4 @@
-To develop with the Honeypot API, you first need to add the Honeypot plugin as a dependency. There are two methods to do this: Jitpack and GitHub Packages. Jitpack compiles on the fly, while GitHub Packages are precompiled. GitHub Packages are also uploaded on each commit and may contain bugs but also contain the latest features, while Jitpack only compiles releases (This, however, is configurable by changing your pom.xml to point to the latest commit ID, but it requires more work).
+To develop with the Honeypot API, you first need to add the Honeypot plugin as a dependency. There are two methods to do this: Jitpack and GitHub Packages. Jitpack compiles on the fly, while GitHub Packages are precompiled. GitHub Packages are also only updated each release, while Jitpack can compile the latest commits.
 
 # Setting up your project
 
