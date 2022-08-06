@@ -2,7 +2,7 @@
 
 ## Commands
 
-All commands require the `honeypot.commands` permission, otherwise staff will not be able to use the plugin.
+Staff will require the `honeypot.commands` permission to use any commands, including `/honeypot help`.
 
 | Command                                                               | Permission       | Description                                                                                                |
 |-----------------------------------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------|
@@ -16,13 +16,13 @@ All commands require the `honeypot.commands` permission, otherwise staff will no
 | /honeypot gui                                                         | honeypot.gui     | Opens the GUI menu                                                                           |
 
 ## Other Permissions
-| Permission       | Description                                                           |
-|------------------|-----------------------------------------------------------------------|
-| honeypot.*       | Gives access to all Honeypot commands                                 |
-| honeypot.break   | Allows players to _break_ Honeypots, regardless of config values      |
-| honeypot.notify  | Notifies staff if a player breaks a "notify" Honeypot                 |
-| honeypot.exempt  | Players with this permission will not be affected by Honeypots        |
-| honeypot.upgrade | Notifies players with this permission of a plugin update upon joining |
+| Permission       | Description                                                                                                    |
+|------------------|----------------------------------------------------------------------------------------------------------------|
+| honeypot.*       | Gives access to all Honeypot commands and permissions below                                                    |
+| honeypot.break   | Allows players to break Honeypots, regardless of config values.<br> They still cannot use `/honeypot remove`   |
+| honeypot.notify  | Notifies staff if a player breaks a "notify" Honeypot                                                          |
+| honeypot.exempt  | Players with this permission will not be affected by Honeypots                                                 |
+| honeypot.upgrade | Notifies players with this permission of a plugin update upon joining                                          |
 
 ## Configs
 See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config) for an example configs and explanations of all their values.
