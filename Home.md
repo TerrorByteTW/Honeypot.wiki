@@ -56,14 +56,8 @@ honeypot.update
 honeypot.upgrade
 * Allows use of the /honeypot upgrade command. This command can be extremely destructive, so please be careful!
 
-## Config.yml
-See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config#configyml) for an example config.yml and an explanation of all values.
-
-## Gui.yml
-See [this link](https://github.com/TerrrorByte/Honeypot/wiki/Example-Config#guiyml) for an example gui.yml and an explanation of all values.
-
-## Honeypots.yml
-See [this link](https://github.com/TerrrorByte/Honeypot/wiki/Example-Config#honeypotsyml) for an example honeypots.yml and an explanation of all values.
+## Configs
+See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config) for an example configs and explanations of all their values.
 
 ## Creating custom actions
 1. Create your Custom Action in the honeypots.yml file (See [this page](https://github.com/TerrrorByte/Honeypot/wiki/Creating-Custom-Actions) for more info)
