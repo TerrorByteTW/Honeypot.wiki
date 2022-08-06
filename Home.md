@@ -1,60 +1,28 @@
 ## Welcome to the Honeypot wiki!
 
 ## Commands
-/honeypot
-* The main command for the Honeypot plugin. This will bring up the GUI by default
 
-/honeypot create <ban | kick | warn | notify | nothing | custom>
-* Create a Honeypot block with the following action. 
+All commands require the `honeypot.commands` permission, otherwise staff will not be able to use the plugin.
 
-/honeypot remove
-* Removes a Honeypot block
+| Command                                                               | Permission       | Description                                                                                                |
+|-----------------------------------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------|
+| /honeypot                                                             | honeypot.gui     | Alias for `/honeypot gui`                                                                                                           |
+| /honeypot create <ban \| kick \| warn \| notify \| nothing \| custom> | honeypot.create  | Creates a honeypot of type `type`                                                                          |
+| /honeypot remove (near \| all)                                        | honeypot.remove  | Remove the honeypot you're looking at. Specify `near` or `all` to remove nearby Honeypots or all Honeypots |
+| /honeypot reload                                                      | honeypot.reload  | Reloads the honeypot config. This is the only command that'll work in the console                          |
+| /honeypot locate                                                      | honeypot.locate  | Locate nearby Honeypots                                                                                    |
+| /honeypot help                                                        |                  | Display the help menu                                                                                      |
+| /honeypot upgrade                                                     | honeypot.upgrade | Upgrade the DB from versions 1.6-2.0.1 to the 2.1.0+ format                                                |
+| /honeypot gui                                                         | honeypot.gui     | Opens the GUI menu                                                                           |
 
-/honeypot reload
-* Reload the configuration file
-
-/honeypot locate
-* Locates all Honeypots within a defined radius (Configuration in config.yml)
-
-/honeypot help
-* Shows the Honeypot help message
-
-/honeypot upgrade
-* Upgrades custom honeypots from version 1.6 to < 2.1.0 to the 2.1.0 format.
-
-## Permissions
-honeypot.*
-* Wildcard permission. Grants all permissions to players who have this, including Honeypot exemptions
-
-honeypot.commands
-* This permission is needed to run any command. Even if you have honeypot.create, honeypot.remove, or honeypot.reload, you must have honeypot.commands to use them
-
-honeypot.create
-* Allows players to use the **/honeypot create** command.
-
-honeypot.custom
-* Allows players to use the **/honeypot create custom** subcommand.
-
-honeypot.remove
-* Enables players to break Honeypot blocks regardless of if the config disables Honeypot destruction or not.
-
-honeypot.removecommand
-* Allows players to use the **/honeypot remove** command.
-
-honeypot.notify
-* Players with this permission are notified to the destruction of *notify* Honeypots, meaning any Honeypot created with **/honeypot create notify** will notify players with this permission.
-
-honeypot.exempt
-* Players with this permission are exempt from all Honeypot actions. Please note if the plugin config disables Honeypot breaking, the player is exempt from an action, and does not have the `honeypot.remove` permission, the honeypot block will not be removed however no action will be taken.
-
-honeypot.reload
-* Allows players to reload the configuration file
-
-honeypot.update
-* Notifies anyone with this permission if there are updates to the plugin at player join
-
-honeypot.upgrade
-* Allows use of the /honeypot upgrade command. This command can be extremely destructive, so please be careful!
+## Other Permissions
+| Permission       | Description                                                           |
+|------------------|-----------------------------------------------------------------------|
+| honeypot.*       | Gives access to all Honeypot commands                                 |
+| honeypot.break   | Allows players to _break_ Honeypots, regardless of config values      |
+| honeypot.notify  | Notifies staff if a player breaks a "notify" Honeypot                 |
+| honeypot.exempt  | Players with this permission will not be affected by Honeypots        |
+| honeypot.upgrade | Notifies players with this permission of a plugin update upon joining |
 
 ## Configs
 See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config) for an example configs and explanations of all their values.
