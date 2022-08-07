@@ -6,12 +6,11 @@
 ######################################################################
 
 # File verison (do NOT edit):
-file-version: 10
+file-version: 12
 
-# If we should enable the cache or not. Caching speeds up Honeypot lookups, but may take up more RAM (This is negligible)
-enable-caching: true
-
-# How many Honeypots to store in Cache at any given time. Only the latest 20 Honeypots are stored. 
+# How many Honeypots to store in cache at any given time. The maximum size is 50, and anything larger than that is ignored.
+# Setting this to <=0 will disable caching
+# Please see https://github.com/TerrrorByte/Honeypot/wiki#faq for more info. If you don't know what this is, leave it alone
 cache-size: 20
 
 # The database-type option has been removed for now. The only options were JSON and SQLite.
@@ -55,13 +54,13 @@ enable-logging: true
 #                      C H A T   S E T T I N G S                     #
 ######################################################################
 
-# Set the reason given when a honeypot kicks, bans, or warns a player
-kick-reason: "Kicked for breaking honeypot blocks. Don't grief!"
-ban-reason: "You have been banned for breaking honeypot blocks"
-warn-message: "Please don't grief builds!"
+# Select your language. Currently only en_US is supported, with translations coming soon!
+# Want to create your own translation? Visit here: https://github.com/TerrrorByte/Honeypot/wiki/Translating-Honeypot
+language: en_US
 
-# The chat prefix for the plugin. Allows you to format it to match your server! :)
-chat-prefix: "&b[Honeypot]&r"
+# If you're providing your own language file, set this to true. If you've incorrectly translated it, though, expect errors in console!
+# If you don't know what this is, leave it set to false
+bypass-language-check: false
 
 ######################################################################
 #                     F I L T E R   S E T T I N G S                  #
@@ -90,7 +89,6 @@ allowed-blocks:
 # Enabling this will allow Honeypots to be created within GriefPrevention claims
 # Disabling this will not allow Honeypots to be created in GriefPrevention claims, even if the player has permission to build there
 respect-griefprevention: false
-
 ```
 
 # gui.yml
