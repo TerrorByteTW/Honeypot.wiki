@@ -14,6 +14,7 @@ Staff will require the `honeypot.commands` permission to use any commands, inclu
 | /honeypot help                                                        |                  | Display the help menu                                                                                      |
 | /honeypot upgrade                                                     | honeypot.upgrade | Upgrade the DB from versions 1.6-2.0.1 to the 2.1.0+ format                                                |
 | /honeypot gui                                                         | honeypot.gui     | Opens the GUI menu                                                                           |
+| /honeypot history                                                     | honeypot.history  | Allows looking up a players honeypot history                                                          |
 
 ## Other Permissions
 | Permission       | Description                                                                                                    |
