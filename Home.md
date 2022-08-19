@@ -1,5 +1,13 @@
 ## Welcome to the Honeypot wiki!
 
+## Goals
+* **👀 Privacy focused.** This plugin only collects basic statistics using bStats and nothing more. If you want to know more about this in layman's terms, I'm happy to share! You can view all stats [here](https://bstats.org/plugin/bukkit/Honeypot/15425)
+* **💪 Lightweight.** I wanted this Honeypot plugin to be lightweight. I'm still working on optimizing the code but so far so good.
+* **😄 Easy to update.** Honeypot uses pretty basic APIs and is hopefully easy to understand, making it not too complicated to update.
+* **🔨 Easy to build upon.** Each object type in the plugin uses a management class which allows me to expand functionality without making major code changes. I designed the command and listener managers to be extensible, enabling me to add commands, subcommands, and listeners at any time without _changing_ existing code, only adding new code. It also has the added benefit of making it easier for other developers to fork and add on things. 
+
+So far I believe I've met those goals, but I'm working on adding more features to the plugin and continuously optimizing as time goes on.
+
 ## Commands
 
 Staff will require the `honeypot.commands` permission to use any commands, including `/honeypot help`.
