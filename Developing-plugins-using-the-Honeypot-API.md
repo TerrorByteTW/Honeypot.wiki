@@ -34,8 +34,8 @@ Add the repo and the dependency to your `pom.xml`
 <repositories>
   <repository>
       <id>github</id>
-      <name>GitHub TerrrorByte Apache Maven Packages</name>
-      <url>https://maven.pkg.github.com/TerrrorByte/Honeypot</url>
+      <name>GitHub TerrorByteTW Apache Maven Packages</name>
+      <url>https://maven.pkg.github.com/TerrorByteTW/Honeypot</url>
       <releases><enabled>true</enabled></releases>
       <snapshots><enabled>true</enabled></snapshots>
   </repository>
@@ -109,7 +109,7 @@ public class Test extends JavaPlugin implements Listener {
 }
 ```
 
-A [demo plugin is here](https://github.com/TerrrorByte/HoneypotAPI-Test-Plugin) if you would like to check it out.
+A [demo plugin is here](https://github.com/TerrorByteTW/HoneypotAPI-Test-Plugin) if you would like to check it out.
 
 # JavaDocs
-JavaDocs are available over at Jitpack: [View Honeypot JavaDocs](https://jitpack.io/com/github/TerrrorByte/Honeypot/honeypot-api/latest/javadoc/)
+JavaDocs are available over at Jitpack: [View Honeypot JavaDocs](https://jitpack.io/com/github/TerrorByteTW/Honeypot/honeypot-api/latest/javadoc/)
