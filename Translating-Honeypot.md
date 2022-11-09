@@ -29,7 +29,7 @@ If you'd like to create your own translations locally without waiting for my plu
 #                      C H A T   S E T T I N G S                     #
 ######################################################################
 
-# Select your language. Currently only en_US is supported, with translations coming soon!
+# Select your language. Currently only en_US, es_MX, and fr_FR are supported, with translations coming soon!
 language: en_US
 
 # If you're providing your own language file, set this to true. If you've incorrectly translated it, though, expect errors in console!
