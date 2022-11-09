@@ -6,7 +6,7 @@ The quickest way to provide translation is via a pull request.
 
 1. Create a fork of the repository. 
 2. Locate the `lang` folder within `src/main/resources/lang`
-3. Create a new file with the language code. For example, if you were creating one for French (France), it would be `fr_FR.yml`. For French (Canada) it would be `fr_CA.yml`. Copy and paste one of the existing language files, then translate everything past the 2nd line (Don't touch the language-version line 😁).
+3. Create a new file with the language code. For example, if you were creating one for Chinese (PRC), it would be `zh_CN.yml`. For Chinese (Hong Kong) it would be `zh_HK.yml`. [Microsoft keeps a list of these language codes as a good reference as part of their Open Specifications.](https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oe376/6c085406-a698-4e12-9d4d-c3b0ee3dbc4a). Copy and paste one of the existing language files, then translate everything past the 2nd line (Don't touch the language-version line 😁).
 4. Commit your changes to your fork
 5. Create a pull request with the new language file. Once I review the changes, I will merge them into the project :)
 
