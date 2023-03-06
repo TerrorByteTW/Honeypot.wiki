@@ -1,7 +1,5 @@
-# HEADS UP!
-GitHub Packages is currently not working. For whatever reason, the Action I was using broke and now it won't run. I don't know why, I don't know how. The error is very vague, and I cannot for the life of me get it working. One day it did, the next it didn't (Quite literally, it was working as of March 2nd, 2023 and as of today, March 5th, 2023, it's not). Please use JitPack or download the actual API files from the releases page. The GitHub instructions will remain here in case I get it working again.
-
-To develop with the Honeypot API, you first need to add the Honeypot plugin as a dependency. There are two methods to do this: Jitpack and GitHub Packages. Jitpack compiles on the fly, while GitHub Packages are precompiled. GitHub Packages are also only updated each release, while Jitpack can compile the latest commits.
+# Heads up!
+GitHub Packages used to be kept up to date with an action. However, for whatever reason that action is no longer working. I've done my best to get it fixed, but I can't seem to figure it out. For now I am manually publishing the packages. If a package is not up to date, please open an Issue and use Jitpack for your dependency repo.
 
 # Setting up your project
 
