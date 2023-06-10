@@ -24,7 +24,7 @@ public class DemoBehavior extends BehaviorProvider {
 
 ```
 
-If you're using any IDE worth its salt, you'll see you're receiving an error that the class doesn't implement the required methods. Go ahead and create that method. The method is `#process(Player p, @Nullable Block block)`. Return true if your behavior provider succeeded at processing, false if not. Your class will now look like this
+If you're using any IDE worth its salt, you'll see you're receiving an error that the class doesn't implement the required methods. Go ahead and create that method. The method definition is `#process(Player p, @Nullable Block block)`. Return true if your behavior provider succeeded at processing, false if not. Your class will now look like this
 
 ```java
 package me.terrorbyte.test;
