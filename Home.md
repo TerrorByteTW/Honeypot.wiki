@@ -15,12 +15,11 @@ Staff will require the `honeypot.commands` permission to use any commands, inclu
 | Command                                                               | Permission       | Description                                                                                                |
 |-----------------------------------------------------------------------|------------------|------------------------------------------------------------------------------------------------------------|
 | /honeypot                                                             | honeypot.gui     | Alias for `/honeypot gui`                                                                                                           |
-| /honeypot create <ban \| kick \| warn \| notify \| nothing \| custom> | honeypot.create  | Creates a honeypot of type `type`                                                                          |
+| /honeypot create <type> | honeypot.create  | Creates a honeypot of type `type`                                                                          |
 | /honeypot remove (near \| all)                                        | honeypot.remove  | Remove the honeypot you're looking at. Specify `near` or `all` to remove nearby Honeypots or all Honeypots |
 | /honeypot reload                                                      | honeypot.reload  | Reloads the honeypot config. This is the only command that'll work in the console                          |
 | /honeypot locate                                                      | honeypot.locate  | Locate nearby Honeypots                                                                                    |
 | /honeypot help                                                        |                  | Display the help menu                                                                                      |
-| /honeypot upgrade                                                     | honeypot.upgrade | Upgrade the DB from versions 1.6-2.0.1 to the 2.1.0+ format                                                |
 | /honeypot gui                                                         | honeypot.gui     | Opens the GUI menu                                                                           |
 | /honeypot history                                                     | honeypot.history  | Allows looking up a players honeypot history                                                          |
 
@@ -31,7 +30,6 @@ Staff will require the `honeypot.commands` permission to use any commands, inclu
 | honeypot.break   | Allows players to break Honeypots, regardless of config values.<br> They still cannot use `/honeypot remove`   |
 | honeypot.notify  | Notifies staff if a player breaks a "notify" Honeypot                                                          |
 | honeypot.exempt  | Players with this permission will not be affected by Honeypots                                                 |
-| honeypot.upgrade | Notifies players with this permission of a plugin update upon joining                                          |
 
 ## Configs
 See [this link](https://github.com/redstonefreak589/Honeypot/wiki/Example-Config) for an example configs and explanations of all their values.
