@@ -6,15 +6,12 @@
 ######################################################################
 
 # File verison (do NOT edit):
-file-version: 14
+file-version: 15
 
 # How many Honeypots to store in cache at any given time. The maximum size is 50, and anything larger than that is ignored.
 # Setting this to <=0 will disable caching
 # Please see https://github.com/TerrorByteTW/Honeypot/wiki#faq for more info. If you don't know what this is, leave it alone
 cache-size: 20
-
-# Determines if the config was generated prior to version 1.6 (DO NOT EDIT)
-upgraded: true
 
 # The database-type option has been removed for now. The only options were JSON and SQLite.
 # JSON support has been removed because I did not like how it was implemented, and it was very difficult to build on to. The default and only option is SQLite, however I plan
@@ -111,7 +108,7 @@ respect-griefprevention: false
 # Code Contributions: TerrrorByte
 # Feature Contributions: MattVid#3488, Jammers
 # Translation Contributions: siyukatu#4489 (ja_JP)
-# Bug Reports: Casper#9647
+# Bug Reports: Casper#9647, siyukatu#4489, MattVid#3488
 # The next line is ignored, just a dummy value so the credits above get populated within the config!
 thank-you: true
 ```
@@ -123,7 +120,7 @@ thank-you: true
 ######################################################################
 
 # File verison (do NOT edit):
-file-version: 5
+file-version: 6
 
 ######################################################################
 #                       G U I   S E T T I N G S                      #
@@ -157,15 +154,6 @@ remove-buttons:
   remove-all-button: RED_CONCRETE
   remove-near-button: YELLOW_CONCRETE
   remove-target-button: GREEN_CONCRETE
-
-# The buttons to display in the create menu
-create-buttons:
-  kick-button: YELLOW_CONCRETE
-  ban-button: RED_CONCRETE
-  warn-button: GREEN_CONCRETE
-  notify-button: OAK_SIGN
-  nothing-button: BARRIER
-  custom-button: WRITTEN_BOOK
 ```
 
 # honeypots.yml
@@ -215,7 +203,7 @@ demo-broadcast:
 ## Language Files
 All language files are formatted like this. Here is the language file for en_US:
 ```yaml
-language-version: 2
+language-version: 3
 prefix: "&6[Honeypot]&r"
 kick-reason: "Kicked for breaking honeypot blocks. Don't grief!"
 ban-reason: "You have been banned for breaking honeypot blocks"
@@ -237,8 +225,6 @@ no-exist: "Could not find that Honeypot type in the config"
 deleted:
   all: "Deleted all honeypot blocks"
   near: "Deleted all honeypot blocks nearby"
-upgrade: "&cWARNING!&r After importing, you must not rename the converted actions! Doing so will cause your Honeypots to cease functioning. Run &c/honeypot upgrade confirm&r to upgrade"
-already-upgraded: "&cYou have already ran the upgrade command!&r You should NOT use this command again. Please reach out to the plugin author if you need to do another upgrade, they can provide instructions on how to do so"
 worldguard: "Honeypots are disabled in this region"
 griefprevention: "This area is protected by GriefPrevention, and you don't have permission to build"
 unknown-error: "Unknown error. Please contact server admin"
