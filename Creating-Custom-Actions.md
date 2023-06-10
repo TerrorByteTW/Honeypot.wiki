@@ -2,11 +2,6 @@
 
 Version v2.1.0 brings a new way to create custom actions. They're more secure and are _much_ more customizable than in previous versions. Let's check it out!
 
-## Upgrading from previous versions
-If you used Honeypot from version 1.6 to 2.0.1, you may have used custom actions. In Honeypot 2.1.0, the way custom actions are handled is different. Luckily, you can easily upgrade them! Run `/honeypot upgrade` and **carefully read the message you receive**. Once read, you can use `/honeypot upgrade confirm` to confirm the upgrade. You may not run this more than once! Once ran, an `upgraded` key will appear in the `honeypots.yml` file and will show true. Do not edit this. If you edit it and run `/honeypot upgrade` again, you'll be in for a bad time. 
-
-I do not suggest renaming the imported actions unless you absolutely need to. Imported actions are listed as `import#`. The upgrade command automatically recreates the Honeypots with the action of `import#`, so that way you don't have to do it yourself. However, if you rename them, your Honeypots will not be able to reference the action and will just not work. Proceed with renaming with caution 😁
-
 ## Custom Action Types
 There are three types of custom actions, and more may be implemented soon:
 1. Command
