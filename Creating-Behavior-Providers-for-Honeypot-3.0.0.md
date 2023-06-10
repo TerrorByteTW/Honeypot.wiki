@@ -59,7 +59,7 @@ public void onLoad() {
 }
 ```
 
-Where `new DemoBehavior()` would be the name of your class.
+Where `new DemoBehavior()` would be the name of your class. Honeypot only allows registration during plugin load, and will prevent registration afterwards. If you attempt to register in your `onEnable()`, it will throw errors in console on purpose. **This is not an error**, you need to properly register your behavior. If you attempt to use /reload or a plugin such as PlugManX to reload Honeypot or any plugin providing custom behaviors, you will experience errors and support will not be provided.
 
 That's it! When you boot Honeypot, if you don't have any other custom behavior providers, you should see that Honeypot registers 5 behavior providers: 4 internal, and yours! When you go to create a Honeypot, yours should be in the list.
 
