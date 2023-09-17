@@ -41,7 +41,7 @@ See [this link](https://github.com/TerrorByteTW/Honeypot/wiki/Example-Config) fo
 
 ## FAQ
 Q) Is Honeypot efficient?<br>
-A) Honeypot tries to be as efficient as possible. It shouldn't cause too much lag on your server, however I'm always optimizing. If you have an issue with the plugin or a suggestion on how to improve it, please let me know!
+A) Honeypot tries to be as efficient as possible. It caches Honeypots in memory to prevent costly database transactions, it does its best to return early if it doesn't need to continue processing an event or events, and other features to help with speed. It shouldn't cause too much lag on your server, however I'm always optimizing. If you have an issue with the plugin or a suggestion on how to improve it, please let me know!
 
 Q) Is Honeypot secure?<br>
 A) I've taken all precautionary steps to ensure Honeypot is secure. Honeypot is obviously a Spigot plugin so it is only as secure as Spigot. It doesn't store any personal information about players or servers, and only collects anonymous statistics via [bStats](https://bstats.org/plugin/bukkit/Honeypot/15425). The plugin is open source for peer review and I also use SonarCloud to scan my code and ensure no slippery security flaws sneak in. Of course, this is all available to the public. Clicking the SonarCloud badge on the README.md page will take you to the SonarCloud dashboard.
