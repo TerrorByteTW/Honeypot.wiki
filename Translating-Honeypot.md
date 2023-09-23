@@ -15,7 +15,7 @@ This is easier, but definitely slower.
 
 1. Locate the `lang` folder within `src/main/resources/lang`
 2. Create a new file with the language code. For example, if you were creating one for Chinese (PRC), it would be `zh_CN.yml`. For Chinese (Hong Kong) it would be `zh_HK.yml`. [Microsoft keeps a list of these language codes as a good reference as part of their Open Specifications](https://learn.microsoft.com/en-us/openspecs/office_standards/ms-oe376/6c085406-a698-4e12-9d4d-c3b0ee3dbc4a). Copy and paste one of the existing language files, then translate everything past the 2nd line (Don't touch the language-version line 😁).
-3. Send the file to me via email at [nate@reprogle.org](mailto:nate@reprogle.org). Once received I will review the file, add it to the repo, and create a new commit.
+3. Send the file to me my Discord in either a ticket or the #honeypot channel. Once received I will review the file, add it to the repo, and create a new commit.
 
 # Creating personal translations
 If you'd like to create your own translations locally without waiting for my plugin to support them, you can do that too! (Please share them though 🥺)
