@@ -21,6 +21,7 @@ There are three placeholders for custom actions. These can be used in commands, 
 - %player% - The player who broke the Honeypot
 - %pLocation% - The location of the Player
 - %bLocation% - The location of the Honeypot
+- %world% - The world the Honeypot was in
 
 ## Icons
 If you use the Honeypot GUI to create a custom action, you will see 1 of 3 different icons for each custom action you have configured:
