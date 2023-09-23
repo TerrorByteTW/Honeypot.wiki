@@ -6,7 +6,7 @@
 ######################################################################
 
 # File verison (do NOT edit):
-file-version: 15
+file-version: 16
 
 # How many Honeypots to store in cache at any given time. The maximum size is 50, and anything larger than that is ignored.
 # Setting this to <=0 will disable caching
@@ -105,8 +105,8 @@ respect-griefprevention: false
 #                           C R E D I T S                            #
 ######################################################################
 # Credit where credit is due! If you contribute to Honeypot in any way, you'll get your name here
-# Code Contributions: TerrrorByte
-# Feature Contributions: MattVid#3488, Jammers
+# Code Contributions: TerrorByte
+# Feature Contributions: MattVid#3488, Jammers, melaniebeedot
 # Translation Contributions: siyukatu#4489 (ja_JP)
 # Bug Reports: Casper#9647, siyukatu#4489, MattVid#3488
 # The next line is ignored, just a dummy value so the credits above get populated within the config!
@@ -171,33 +171,34 @@ remove-buttons:
 # %player% - The player who broke the Honeypot           #
 # %pLocation% - The location of the Player               #
 # %bLocation% - The location of the Honeypot             #
+# %world% - The world the Honeypot was in                #
 # For more information, please visit the Honeypot wiki   #
 ##########################################################
 
 demo-command:
   type: command
   commands:
-  - eco take %player% 1000
-  - minecraft:clear %player%
+    - "eco take %player% 1000"
+    - "minecraft:clear %player%"
   messages:
-  - Bad player! You've been fined &4$1000&r for breaking Honeypots
+    - "Bad player! You've been fined &4$1000&r for breaking Honeypots"
 
 demo-permission:
   type: permission
   permissions-add:
-  - my.special.permission
+    - my.special.permission
   permissions-remove:
-  - essentials.kit
-  - essentials.back
-  messages: []
+    - essentials.kit
+    - essentials.back
+  messages: [ ]
 
 demo-broadcast:
   type: broadcast
   broadcasts:
-  - '%player% was caught breaking a Honeypot at %bLocation%! Everyone boo them'
-  - You can have more than one message in the broadcast field
+    - "%player% was caught breaking a Honeypot at %bLocation%! Everyone boo them"
+    - "You can have more than one message in the broadcast field"
   messages:
-  - Shame on you, %player%, the whole server knows now.
+    - "Shame on you, %player%, the whole server knows now."
 ```
 
 ## Language Files
