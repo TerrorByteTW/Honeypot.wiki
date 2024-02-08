@@ -36,7 +36,7 @@ See [this link](https://github.com/TerrorByteTW/Honeypot/wiki/Example-Config) fo
 
 ## Creating custom actions
 1. Create your Custom Action in the honeypots.yml file (See [this page](https://github.com/TerrorByteTW/Honeypot/wiki/Creating-Custom-Actions) for more info)
-2. Type `/honeypot create custom <action name>`. Action Name will tab-complete based on values in the config!
+2. Type `/honeypot create <action name>`. Action Name will tab-complete based on values in the config!
 3. You may also use the GUI to create custom actions. See [this page](https://github.com/TerrorByteTW/Honeypot/wiki/Creating-Custom-Actions#icons) for info one what each icon means in the GUI.
 
 ## FAQ
