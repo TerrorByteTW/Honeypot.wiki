@@ -76,7 +76,7 @@ The token needs at least the read:packages scope.
 Shading is not necessary as the Honeypot Core is required for use with this API. You will need to either [depend or softdepend](https://www.spigotmc.org/wiki/plugin-yml/#optional-attributes) Honeypot in your plugin.yml.
 
 # Demo Plugin
-The API currently includes 9 custom event listeners, the storage managers and objects, WorldGuard/GriefPrevention utilities, and APIs necessary for Behavior Providers. It's designed to hopefully be as easy to use as possible. This code is all you need to build a 100% functional plugin using the Honeypot API
+The API currently includes 9 custom event listeners, the storage managers and objects, WorldGuard/GriefPrevention/Lands adapters, and APIs necessary for Behavior Providers. It's designed to hopefully be as easy to use as possible. This code is all you need to build a 100% functional plugin using the Honeypot API
 
 ```java
 package me.terrorbyte.test;
