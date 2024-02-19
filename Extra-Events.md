@@ -1,5 +1,5 @@
 # Extra Events
-Honeypot contains a slew of event listeners to ensure that Honeypot blocks can't be messed with. These include listeners for `BlockBreakEvent`, `BlockBurnEvent`, `BlockFromToEvent` (When water flows, as an example), `PistonExtendEvent` and `PistonRetractEvent`, and many more.
+Honeypot contains a slew of event listeners to ensure that Honeypot blocks can't be messed with. These include listeners for `BlockBreakEvent`, `BlockBurnEvent`, `PistonExtendEvent` and `PistonRetractEvent`, and many more.
 
 However, some events may not be necessary for you, and could cause additional overhead, such as `LeavesDecayEvent` or `SignChangeEvent`. These events are, therefore, disabled by default but can be enabled in config by changing `enable-extra-events` under **PLUGIN SETTINGS** to true.
 
