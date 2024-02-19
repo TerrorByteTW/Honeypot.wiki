@@ -10,3 +10,4 @@ A full list of events that can be enabled are here. Note that this is an "all-or
 | BlockFormEvent | This event listener is responsible for preventing Honeypot destruction by a block forming (Examples of block forming include snow from a snow golem). This event could trigger without player interaction, as a result. |
 | LeavesDecayEvent | This event listener is responsible for preventing Honeypots created from naturally generating leaves from being destroyed when/if they decay. This also means that it'll trigger any time leaves decay, even if player interaction wasn't involved. |
 | SignChangeEvent | This event listener is responsible for preventing text changing on Honeypots created from signs |
+| BlockFromToEvent | This event monitors for water and lava flowing, breaking Honeypots in the process. This can be disabled, and the Ghost Honeypot Fixer will handle removing Honeypots that have been broken by water or lava based on the interval set in config |
