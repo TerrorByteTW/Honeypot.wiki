@@ -1,7 +1,5 @@
-# Heads up!
-GitHub Packages used to be kept up to date with an action. However, for whatever reason that action is no longer working. I've done my best to get it fixed, but I can't seem to figure it out. For now I am manually publishing the packages. If a package is not up to date, please open an Issue and use Jitpack for your dependency repo.
-
 # Setting up your project
+I personally use Gradle, however I find most people use Maven for their plugins when first starting out. If you are using Gradle, the instructions are similar.
 
 ## Using Maven and Jitpack
 
@@ -19,13 +17,13 @@ Add the repo and the dependency to your `pom.xml`
 <dependencies>
   <dependency>
     <groupId>org.reprogle</groupId>
-    <artifactId>honeypot-core</artifactId>
-    <version>CORE_VERSION</version>
+    <artifactId>honeypot-api</artifactId>
+    <version>API_VERSION</version>
   </dependency>
 </dependencies>
 ```
 
-Replace the `CORE_VERSION` with the version of the API you want. You can also enter something like `[2.0.2.1,)` to use, at minimum, version 2.0.2.1 but try to use the latest available. If the version hasn't been built by Jitpack yet, then it may look like Maven will "freeze" on downloading. Don't worry! It's just building the API, and this may take a while (3-5 minutes).
+Replace the `API_VERSION` with the version of the API you want. You can also enter something like `[3.2.1,)` to use, at minimum, version 3.2.1 but try to use the latest available. If the version hasn't been built by Jitpack yet, then it may look like Maven will "freeze" on downloading. Don't worry! It's just building the API, and this may take a while (3-5 minutes).
 
 ## Using Maven with GitHub Packages
 
@@ -47,13 +45,13 @@ Add the repo and the dependency to your `pom.xml`
 <dependencies>
   <dependency>
     <groupId>org.reprogle</groupId>
-    <artifactId>honeypot-CORE</artifactId>
-    <version>CORE_VERSION</version>
+    <artifactId>honeypot-api</artifactId>
+    <version>API_VERSION</version>
   </dependency>
 </dependencies
 ```
 
-Replace the `CORE_VERSION` with the version of the API you want. You can also enter something like `[2.0.2.1,)` to use, at minimum, version 2.0.2.1 but try to use the latest available.
+Replace the `API_VERSION` with the version of the API you want. You can also enter something like `[3.2.1,)` to use, at minimum, version 3.2.1 but try to use the latest available.
 
 Add the authentication to the Package Registry in your global `settings.xml`:
 `USER_HOME\.m2\settings.xml`
