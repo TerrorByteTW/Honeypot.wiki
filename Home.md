@@ -22,6 +22,7 @@ Staff will require the `honeypot.commands` permission to use any commands, inclu
 | /honeypot help                                                        |                  | Display the help menu                                                                                      |
 | /honeypot gui                                                         | honeypot.gui     | Opens the GUI menu                                                                           |
 | /honeypot history                                                     | honeypot.history  | Allows looking up a players honeypot history                                                          |
+| /honeypot debug                                                       | honeypot.debug   | Allows users to peer into PDC data, if there is any. Only really useful for the developer of Honeypot, and must be enabled in config.
 
 ## Other Permissions
 | Permission       | Description                                                                                                    |
@@ -36,7 +37,7 @@ See [this link](https://github.com/TerrorByteTW/Honeypot/wiki/Example-Config) fo
 
 ## Creating custom actions
 1. Create your Custom Action in the honeypots.yml file (See [this page](https://github.com/TerrorByteTW/Honeypot/wiki/Creating-Custom-Actions) for more info)
-2. Type `/honeypot create <action name>`. Action Name will tab-complete based on values in the config!
+2. Type `/honeypot create <action name>`. Enabled behavior providers (Including the built-in ones) and custom actions will be displayed in the same list. Action Name will tab-complete based on values in the config! Remember, Behavior Providers take precedence over custom actions.
 3. You may also use the GUI to create custom actions. See [this page](https://github.com/TerrorByteTW/Honeypot/wiki/Creating-Custom-Actions#icons) for info one what each icon means in the GUI.
 
 ## Placeholders
