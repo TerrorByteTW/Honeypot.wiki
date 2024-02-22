@@ -1,9 +1,12 @@
+# THIS PAGE IS BEING UPDATED
+Here be dragons! This page is out of date, and is in the process of being updated. Check back later for the most up-to-date info!
+
 # Creating custom actions
 
 Version v2.1.0 brings a new way to create custom actions. They're more secure and are _much_ more customizable than in previous versions. Let's check it out!
 
-## Custom Action Types
-There are three types of custom actions, and more may be implemented soon:
+## Custom Action Features
+Custom actions may implement one or more feature, and more may be implemented soon:
 1. Command
 2. Permission
 3. Broadcast
@@ -13,7 +16,7 @@ A permission action can grant and remove permissions from a player upon breaking
 A broadcast action broadcasts a message to all players on the server.
 
 ## Messages
-Each action type, regardless of which one, also supports messages. Messages are a list of, well, messages you'd like to send to a player. You can have one, or you can have 100. There really isn't a limit.
+Actions also supports messages. Messages are a list of, well, messages you'd like to send to a player. You can have one, or you can have 100. There really isn't a limit.
 
 ## Placeholders
 There are three placeholders for custom actions. These can be used in commands, messages, and broadcasts, but **not** permissions. These are also listed in the config comments in case you forget.
