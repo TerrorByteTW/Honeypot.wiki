@@ -1,25 +1,22 @@
-# THIS PAGE IS BEING UPDATED
-Here be dragons! This page is out of date, and is in the process of being updated. Check back later for the most up-to-date info!
-
 # Creating custom actions
 
-Version v2.1.0 brings a new way to create custom actions. They're more secure and are _much_ more customizable than in previous versions. Let's check it out!
+Version v2.1.0 brings a new way to create custom actions. They are more secure that previous methods by requiring customization via the filesystem (Meaning: Access to your panel or the host itself) and are _much_ more customizable than in previous versions. Let's check it out!
 
 ## Custom Action Features
-Custom actions may implement one or more feature, and more may be implemented soon:
-1. Command
-2. Permission
-3. Broadcast
+Custom actions may implement one or more features, and more may be implemented:
+* Command
+* Permission
+* Broadcast
 
-A command action runs a list of commands. No longer are you limited to just one command!
-A permission action can grant and remove permissions from a player upon breaking.
-A broadcast action broadcasts a message to all players on the server.
+A command action runs a list of commands. No longer are you limited to just one command! <br>
+A permission action can grant and remove permissions from a player upon breaking. <br>
+A broadcast action broadcasts a message to all players on the server. <br>
 
 ## Messages
 Actions also supports messages. Messages are a list of, well, messages you'd like to send to a player. You can have one, or you can have 100. There really isn't a limit.
 
 ## Placeholders
-There are three placeholders for custom actions. These can be used in commands, messages, and broadcasts, but **not** permissions. These are also listed in the config comments in case you forget.
+There are four placeholders for custom actions. These can be used in commands, messages, and broadcasts, but **not** permissions. These are also listed in the config comments in case you forget.
 
 - %player% - The player who broke the Honeypot
 - %pLocation% - The location of the Player
@@ -27,57 +24,36 @@ There are three placeholders for custom actions. These can be used in commands, 
 - %world% - The world the Honeypot was in
 
 ## Icons
-If you use the Honeypot GUI to create a custom action, you will see 1 of 3 different icons for each custom action you have configured:
-1. Command Block
-2. Tripwire Hook
-3. Book
-
-These correspond to command, permission, and broadcast types, respectively. The name of these items will be the name of your action. This makes it just a bit easier to identify your custom action.
+To make it easier to identify your actions if you chose to use the GUI to create Honeypots, you may provide an `icon` in the action definition. These icons are simply the name of a block or item you'd like them to display. However, they must be formatted in a specific way. To get a list of _all_ the Materials you can use as icons, [visit the Spigot documentation here](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html).
 
 ## Example
 Take a look at the below action. This is one of the included demo actions in the plugin.
 
 ```yaml
-demo-command:
-  type: command
+demo-everything:
   commands:
-  - eco take %player% 1000
-  - minecraft:clear %player%
-  messages:
-  - Bad player! You've been fined &4$1000&r for breaking Honeypots
-```
-
-An action is built first by specifying a root key. In YML, indentation defines the location of the key. A root key is a key with no indentation. This means that `demo-command` is the root key. 
-
-Next, you have three different indented subkeys: type, commands, and messages. Type is where you specify which type of Honeypot you'd like this to be. In this case, it's a command Honeypot. You can specify a list of commands, or just one. It's up to you. Just make sure you format this as a list, regardless of how many commands you have!
-
-Finally, you have a messages subkey. This is also a list of messages you'd like to send the player. Notice that it supports color formatting as well.
-
-***
-
-Let's take a look at another type of action
-```yaml
-demo-permission:
-  type: permission
+    - "eco take %player% 1000"
+    - "minecraft:clear %player%"
   permissions-add:
-  - my.special.permission
+    - my.special.permission
   permissions-remove:
-  - essentials.kit
-  - essentials.back
-  messages: []
+    - essentials.kit
+    - essentials.back
+  broadcasts:
+    - "%player% was caught breaking a Honeypot at %bLocation%! Everyone boo them"
+    - "You can have more than one message in the broadcast field"
+  messages:
+    - "Bad player! You've been fined &4$1000&r for breaking Honeypots"
+  icon: HONEY_BLOCK
 ```
 
-In this, we see the root key is `demo-permission`, meaning our action is called demo-permission. We also see it's a permission type action. In permission type actions, you can add and remove permissions from a player. If you don't want to add or remove any, you can just leave the corresponding subkey as an empty list. For example:
-```yaml
-permissions-add: []
-```
+An action is built first by specifying a root key. In YAML, indentation drives pretty much the entire file format, and determines "where" a key lives in the document tree. A root key is a key with no indentation. This means that `demo-everything` is the root key. 
 
-You can also see the messages field is blank. This means that the player will not receive any notification that they broke a Honeypot.
-
+Next, you have multiple different indented options: commands, permissions-add, permissions-remove, broadcasts, messages, and icon. You can have all of these options, or omit some of these options. It really doesn't matter. You can also specify lists in each option, or just have a single item. It's up to you. Just make sure you format this as a list, regardless of how many commands you have!
 
 ***
 
-Finally, please note that if you want to start a message, broadcast, etc. with a placeholder, please make sure you include `''` as well, otherwise it will throw an error. For example, this is acceptable
+Please note that if you want to start a message, broadcast, etc. with a placeholder (Internal or part of PlaceholderAPI), please make sure you include `''` as well, otherwise it will throw an error. For example, this is acceptable
 
 ```yaml
   broadcasts:
@@ -89,3 +65,5 @@ This will error
   broadcasts:
   - %player% was caught breaking a Honeypot at %bLocation%! Everyone boo them
 ```
+
+This is due to the syntax of YAML, and not Honeypot. Be sure you always follow YAML syntax rules!
