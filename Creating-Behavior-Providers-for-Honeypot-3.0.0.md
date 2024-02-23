@@ -13,9 +13,9 @@ At this point, your class should look like this:
 package me.terrorbyte.test;
 
 import org.jetbrains.annotations.Nullable;
-import org.reprogle.honeypot.providers.Behavior;
-import org.reprogle.honeypot.providers.BehaviorProvider;
-import org.reprogle.honeypot.providers.BehaviorType;
+import org.reprogle.honeypot.common.providers.Behavior;
+import org.reprogle.honeypot.common.providers.BehaviorProvider;
+import org.reprogle.honeypot.common.providers.BehaviorType;
 
 @Behavior(type = BehaviorType.CUSTOM, name = "chicken-storm", icon = Material.CHICKEN_SPAWN_EGG)
 public class DemoBehavior extends BehaviorProvider {
@@ -24,7 +24,7 @@ public class DemoBehavior extends BehaviorProvider {
 
 ```
 
-If you're using any IDE worth its salt, you'll see you're receiving an error that the class doesn't implement the required methods. Go ahead and create that method. The method definition is `#process(Player p, @Nullable Block block)`. Return true if your behavior provider succeeded at processing, false if not. Your class will now look like this
+You should be receiving an error at this point because your provider doesn't implement the required methods. Go ahead and create them, most proper IDE's and code editors can do this for you. The method definition is `#process(Player p, Block block)`. Return true if your behavior provider succeeded at processing, false if not. Your class will now look like this
 
 ```java
 package me.terrorbyte.test;
@@ -32,9 +32,9 @@ package me.terrorbyte.test;
 import org.bukkit.block.Block;
 import org.bukkit.entity.Player;
 import org.jetbrains.annotations.Nullable;
-import org.reprogle.honeypot.providers.Behavior;
-import org.reprogle.honeypot.providers.BehaviorProvider;
-import org.reprogle.honeypot.providers.BehaviorType;
+import org.reprogle.honeypot.common.providers.Behavior;
+import org.reprogle.honeypot.common.providers.BehaviorProvider;
+import org.reprogle.honeypot.common.providers.BehaviorType;
 
 import java.util.Objects;
 
@@ -42,15 +42,15 @@ import java.util.Objects;
 public class DemoBehavior extends BehaviorProvider {
 
 	@Override
-	public boolean process(Player p, @Nullable Block block) {
+	public boolean process(Player p, Block block) {
 		return true;
 	}
 }
 ```
 
-At this point, you can put whatever code you want in the process method. The player is the player that triggered the action, and the Block is/was the Honeypot block. The block should always be provided for externally registered providers, but always check for `null` anyway!
+At this point, you can put whatever code you want in the process method. The player is the player that triggered the action, and the Block that is/was the Honeypot block. Player and Block will always be provided, even if they're not needed in your case.
 
-Finally, you need to register your provider. To do so, head to your main plugin where the lifecycle methods are, and in your `#onLoad()` method (If you don't have one, create one), register the provider as such:
+Finally, you need to register your provider. To do so, head to your main class where your lifecycle methods are, and in your `#onLoad()` method (If you don't have one, create one), register the provider as such:
 
 ```java
 @Override
