@@ -1,12 +1,12 @@
-## Welcome to the Honeypot wiki!
+# Welcome to the Honeypot wiki!
 
-## Goals
-* **👀 Privacy focused.** This plugin only collects basic statistics using bStats and nothing more. If you want to know more about this in layman's terms, I'm happy to share! You can view all stats [here](https://bstats.org/plugin/bukkit/Honeypot/15425)
-* **💪 Lightweight.** I wanted this Honeypot plugin to be lightweight. I'm still working on optimizing the code but so far so good.
-* **😄 Easy to update.** Honeypot uses pretty basic APIs and is hopefully easy to understand, making it not too complicated to update.
-* **🔨 Easy to build upon.** Each object type in the plugin uses a management class which allows me to expand functionality without making major code changes. I designed the command and listener managers to be extensible, enabling me to add commands, subcommands, and listeners at any time without _changing_ existing code, only adding new code. It also has the added benefit of making it easier for other developers to fork and add on things. 
+## Why Honeypot?
+* **👀 Privacy focused.** We don't want your data! Most plugins are open source, but those that aren't are difficult to review, meaning you can't check what they're doing! This plugin only collects basic statistics using bStats and nothing more. bStats is a trusted analytics system, and is used everywhere. It's even embedded in Paper and the Velocity proxy. If you want to know more about this in layman's terms, I'm happy to share! You can view all stats [here](https://bstats.org/plugin/bukkit/Honeypot/15425)
+* **💪 Lightweight.** I wanted this Honeypot plugin to be lightweight. I'm still working on optimizing the code but so far so good. Just recently PDC support for Honeypot Blocks was introduced, drastically reducing the time necessary to lookup Honeypots due to costly SQLite queries.
+* **😄 Easy to update.** Honeypot does its work using simple Bukkit APIs, avoiding complex systems such as NMS, making it easy to understand and update if/when breaking changes occur. An example is the `/honeypot locate` command, which summons a No-AI, glowing, invincible slime instead of NMS to visually highlight the block!
+* **🔨 Easy to build upon.** Each object type in the plugin uses a management class which allows for east expansion to functionality without making major code changes. I designed the command and listener managers to be extensible, enabling me to add commands, subcommands, and listeners at any time without changing _existing_ code, only adding new code. More recently, Honeypot has been rewritten to use Dependency Injection pretty much _everywhere_, which makes it stupidly easy for other developers to fork and add on things. Need a dependency? Just `@Inject`!
 
-So far I believe I've met those goals, but I'm working on adding more features to the plugin and continuously optimizing as time goes on.
+The plugin is still a work-in-progress. That's not to say it isn't functional, but new features are always being added, and you can't say something is finished if you're still working on it, can you? 😉
 
 ## Commands
 
@@ -27,7 +27,7 @@ Staff will require the `honeypot.commands` permission to use any commands, inclu
 ## Other Permissions
 | Permission       | Description                                                                                                    |
 |------------------|----------------------------------------------------------------------------------------------------------------|
-| honeypot.*       | Gives access to all Honeypot commands and permissions below                                                    |
+| honeypot.*       | Gives access to all Honeypot commands and permissions                                                          |
 | honeypot.break   | Allows players to break Honeypots, regardless of config values.<br> They still cannot use `/honeypot remove`   |
 | honeypot.notify  | Anyone with this permission will be notified if players break "notify" honeypots                               |
 | honeypot.exempt  | Players with this permission will not be affected by Honeypots                                                 |
