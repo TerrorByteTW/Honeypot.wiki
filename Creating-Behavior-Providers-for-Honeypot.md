@@ -55,9 +55,12 @@ Finally, you need to register your provider. To do so, head to your main class w
 ```java
 @Override
 public void onLoad() {
-    Honeypot.getRegistry().register(new DemoBehavior());
+    Honeypot.getBehaviorRegistry().register(new DemoBehavior());
 }
 ```
+
+> [!IMPORTANT]  
+> In Honeypot 3.4.0, the above method changed from `Honeypot.getRegistry()` to `Honeypot.getBehaviorRegistry()` in order to support custom storage providers. Developers *must* update their plugins to support this, and plugins that aren't updated will crash on launch.
 
 Where `new DemoBehavior()` would be the name of your class. Honeypot only allows registration during plugin load, and will prevent registration afterwards. If you attempt to register in your `onEnable()`, it will throw errors in console on purpose. **This is not an error**, you need to properly register your behavior. If you attempt to use /reload or a plugin such as PlugManX to reload Honeypot or any plugin providing custom behaviors, you will experience errors and support will not be provided.
 
