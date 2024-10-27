@@ -22,7 +22,6 @@ Staff will require the `honeypot.commands` permission to use any commands, inclu
 | /honeypot help                                                        |                  | Display the help menu                                                                                      |
 | /honeypot gui                                                         | honeypot.gui     | Opens the GUI menu                                                                           |
 | /honeypot history                                                     | honeypot.history  | Allows looking up a players honeypot history                                                          |
-| /honeypot debug                                                       | honeypot.debug   | Allows users to peer into PDC data, if there is any. Only really useful for the developer of Honeypot, and must be enabled in config.
 
 ## Other Permissions
 | Permission       | Description                                                                                                    |
