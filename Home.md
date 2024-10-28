@@ -1,5 +1,7 @@
 # Welcome to the Honeypot wiki!
 
+# Looking for the 3.4.0 docs? They aren't here...yet. I'm writing all new, much more detailed and organized documentation for Honeypot. Expect it by November 1st, 2024.
+
 ## Why Honeypot?
 * **👀 Privacy focused.** We don't want your data! Most plugins are open source, but those that aren't are difficult to review, meaning you can't check what they're doing! This plugin only collects basic statistics using bStats and nothing more. bStats is a trusted analytics system, and is used everywhere. It's even embedded in Paper and the Velocity proxy. If you want to know more about this in layman's terms, I'm happy to share! You can view all stats [here](https://bstats.org/plugin/bukkit/Honeypot/15425)
 * **💪 Lightweight.** I wanted this Honeypot plugin to be lightweight. I'm still working on optimizing the code but so far so good. Just recently PDC support for Honeypot Blocks was introduced, drastically reducing the time necessary to lookup Honeypots due to costly SQLite queries.
