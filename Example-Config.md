@@ -1,1 +1,0 @@
-This page no longer keeps example configs. If you want to see all the configs that Honeypot has, [visit this link](https://github.com/TerrorByteTW/Honeypot/tree/master/spigot/src/main/resources) to navigate to it within the repo.
